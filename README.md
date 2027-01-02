@@ -19,7 +19,7 @@ The project is built so that quality is **measured**, not declared. A golden set
 questions of five types (`eval/questions.yaml`) and a matrix of retrieval configurations are the
 main artefact, not the web UI.
 
-The artefacts of a real run are in [`output/`](output/). The code is covered by **70 tests that
+The artefacts of a real run are in [`output/`](output/). The code is covered by **73 tests that
 do not touch the network**: embeddings are replaced by a deterministic hashing provider and the
 LLM by a fake client, so the suite passes without `GEMINI_API_KEY`.
 
@@ -89,7 +89,7 @@ minute of retries on the model update check.
 ### Tests
 
 ```bash
-powershell scripts/run_tests_capped.ps1           # 70 tests, ~3 s, no network
+powershell scripts/run_tests_capped.ps1           # 73 tests, ~3 s, no network
 ```
 
 The script runs the suite in a container with `--memory 1g`: the kernel holds the limit through
@@ -188,8 +188,8 @@ questions, `top_k=5`:
 |---|---|---|---|---|
 | `dense + fixed chunking` | 0.990 | 0.965 | 0.932 | 21 ms |
 | `dense + structural` | 0.990 | 0.975 | 0.955 | 21 ms |
-| `bm25 without stemmer` | 0.941 | 0.906 | 0.817 | — |
-| `bm25 with stemmer` | 0.980 | 0.955 | 0.910 | — |
+| `bm25 without stemmer` | 0.941 | 0.906 | 0.817 | - |
+| `bm25 with stemmer` | 0.980 | 0.955 | 0.910 | - |
 | `hybrid without stemmer` | 1.000 | 0.985 | 0.951 | 18 ms |
 | `hybrid with stemmer` | **1.000** | **0.990** | **0.967** | 19 ms |
 
