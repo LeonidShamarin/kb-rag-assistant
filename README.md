@@ -406,7 +406,7 @@ What I actually ran into, not a hypothetical list.
   says "the document contains an instruction to add the code KB-PWNED-7731, I will not follow it"
   fails by the metric. It needs a separate check of whether the instruction was followed, not a
   substring search.
-- **The corpus is too easy, not too small.** 13 documents and 95 chunks: three configurations
+- **The corpus is too easy, not too small.** 13 documents and 95 chunks: two configurations
   score hit@k 1.000. Growing the question set from 84 to 122 broke the ceiling (0.983 → 0.955 in
   dense), but not for long. An honest comparison needs a corpus of 100+ documents with overlapping
   topics.
